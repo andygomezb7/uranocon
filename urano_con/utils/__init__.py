@@ -1,0 +1,23 @@
+"""
+__init__.py para el módulo de utilidades
+"""
+
+from .constants import *
+
+__all__ = [
+    'ESTADO_ACTIVO',
+    'ESTADO_INACTIVO',
+    'ESTADO_PAUSADO',
+    'ESTADO_ERROR',
+    'EVENTO_DATOS_SEGMENTADOS',
+    'EVENTO_DATOS_PROCESADOS',
+    'EVENTO_ERROR',
+    'EVENTO_ESTADO_CAMBIADO',
+    'SOLICITUD_EXTERNA',
+    'SOLICITUD_INTERNA',
+    'SOLICITUD_ENRIQUECIMIENTO',
+    'METODO_RELACION',
+    'METODO_SEGMENTACION',
+    'METODO_GENERACION',
+    'METODO_SOLICITUD'
+]

@@ -1,0 +1,15 @@
+./node_modules
+./___pycache__
+./datos_entrenamiento
+./modelos
+.env
+./urano_con.egg-info
+./urano_con/__pycache__
+./urano_con/patterns/__pycache__
+./urano_con/utils/__pycache__
+./urano_con/patterns/spanish_constructor/__pycache__
+./urano_con/patterns/overfitting_detector/__pycache__
+./urano_con/patterns/quantization/__pycache__
+./urano_con/patterns/pattern_systems/__pycache__
+./urano_con/patterns/fine_tuning/__pycache__
+./urano_con/patterns/pattern_systems/__pycache__

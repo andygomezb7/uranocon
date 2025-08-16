@@ -1,0 +1,1 @@
+{"d_model": 256, "num_heads": 8, "num_layers": 4, "d_ff": 1024, "vocab_size": 89}
